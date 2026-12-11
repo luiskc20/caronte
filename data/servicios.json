@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "nombre": "Desarrollo Web Full Stack",
+    "areas": ["Tecnología", "Programación", "Diseño Web"],
+    "descripcion": "Creación de aplicaciones web completas abarcando tanto el frontend como el backend y bases de datos.",
+    "imagen": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcRpRV7iaoZa6AqR-hpLe5pCqKRwjEHKeN4nOv4huYCrI_huCxW2JzS_3MBv2jE324qD-mkLrH2bJdk_zEU",
+    "imagenAlt": "Pantalla de ordenador mostrando código fuente de desarrollo web"
+  },
+  {
+    "id": 2,
+    "nombre": "Inteligencia Artificial y Machine Learning",
+    "areas": ["Ciencia de Datos", "Tecnología", "Automatización"],
+    "descripcion": "Diseño de algoritmos y modelos predictivos capaces de aprender y tomar decisiones basadas en datos.",
+    "imagen": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQAVk48sjN7gWqi8AvW5MKZpJ-ZMgzTYglZiNpAPzxmmZSmqoMwgXTQzruhbhLnFcq4pQHX8zH7HQLVYWQ",
+    "imagenAlt": "Representación visual de una red neuronal artificial iluminada"
+  },
+  {
+    "id": 3,
+    "nombre": "Marketing Digital y SEO",
+    "areas": ["Negocios", "Comunicación", "Analítica"],
+    "descripcion": "Estrategias de posicionamiento en buscadores, gestión de redes sociales y campañas de publicidad online.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSKBBJ3oJ7eq6E3IL1B6EsCCVgmsXTrv2Ghc609xFi6VYmaT00p3DRiTmPgO0HNCXN-xKjSKrUzMHjqNWc",
+    "imagenAlt": "Gráficos de crecimiento y métricas de marketing en un panel virtual"
+  },
+  {
+    "id": 4,
+    "nombre": "Diseño UX/UI",
+    "areas": ["Diseño", "Tecnología", "Psicología del Usuario"],
+    "descripcion": "Planificación y diseño de interfaces digitales centradas en la usabilidad y la experiencia del usuario.",
+    "imagen": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSrvryt-6zJUI7k3tHxlVYUvJbQtHT_KsqJpWfSThzas31Kyt3R-Y_uzvwGA2B8ufrxzdwdnnajMTWUdw8",
+    "imagenAlt": "Diseñadores colaborando sobre bocetos de wireframes y prototipos de aplicaciones"
+  },
+  {
+    "id": 5,
+    "nombre": "Ciberseguridad",
+    "areas": ["Seguridad Informática", "Redes", "Tecnología"],
+    "descripcion": "Protección de sistemas, redes y datos frente a ataques digitales y accesos no autorizados.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcQRI_1SZpwU2RzTN8TirvIgVpodNgMJYfSfsEqERDJKPnaDHFle85ntFNHmGOoihMpMshDE8R9_tsmTHCw",
+    "imagenAlt": "Candado digital sobre un fondo de red tecnológica"
+  },
+  {
+    "id": 6,
+    "nombre": "Gestión de Proyectos Ágiles",
+    "areas": ["Administración", "Liderazgo", "Negocios"],
+    "descripcion": "Implementación de metodologías como Scrum y Kanban para optimizar la entrega continua de valor.",
+    "imagen": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRI9bCCd4YprIreXqR1RKclAZIkT0NJ3ml_NJP1b1frQRyymfeBdiydppFWxAV5EOUJLdB8_vySozchTJ4",
+    "imagenAlt": "Tablero Kanban con tarjetas de tareas organizadas por columnas de flujo de trabajo"
+  },
+  {
+    "id": 7,
+    "nombre": "Analítica de Datos (Big Data)",
+    "areas": ["Ciencia de Datos", "Estadística", "Negocios"],
+    "descripcion": "Procesamiento y análisis de grandes volúmenes de información para extraer patrones y apoyar decisiones.",
+    "imagen": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcSLJJd7XHjUru5jwYSvJU7sirXHMMyp09rxB3PYwM4XW6TeCKlyRuv-75vZPJ24Fq42aYKDmBKUKrGkwc8",
+    "imagenAlt": "Panel de visualización de datos con múltiples gráficos estadísticos"
+  },
+  {
+    "id": 8,
+    "nombre": "Energías Renovables",
+    "areas": ["Ingeniería", "Medio Ambiente", "Sostenibilidad"],
+    "descripcion": "Desarrollo e implementación de tecnologías limpias como la energía solar, eólica e hidráulica.",
+    "imagen": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRb1B0DhLlgzhjas5cDOCd2UWc9CsaNsQgn80lWxtW7INAWVCLA4r6pDtcyfwtROSEX202Xl9ewDvv4SOc",
+    "imagenAlt": "Aerogeneradores y paneles solares integrados en un entorno natural"
+  },
+  {
+    "id": 9,
+    "nombre": "Biotecnología",
+    "areas": ["Ciencia", "Salud", "Investigación"],
+    "descripcion": "Aplicación de principios biológicos y tecnológicos para crear productos en medicina, agricultura e industria.",
+    "imagen": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRGXLDAM8o9lELifBHf-XYRwShDdDKYoqK3PlaeLMMmnygFLw2oie5-i4GdCZYohcwfWHhcdrOMzqzkl78",
+    "imagenAlt": "Investigadores analizando muestras biológicas en un laboratorio moderno"
+  },
+  {
+    "id": 10,
+    "nombre": "Comercio Electrónico",
+    "areas": ["Ventas", "Logística", "Negocios"],
+    "descripcion": "Gestión de tiendas online, pasarelas de pago, atención al cliente y cadenas de suministro digitales.",
+    "imagen": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQfDRLLg_VB9SolYl7g6Zq5U3AAEU0L05t838no_slcyfvgRjnraAa7CIwpHVzB0k1df9ArAvsoZ9pa5pA",
+    "imagenAlt": "Ordenador portátil mostrando iconos de bolsa de compras y paquete de envío"
+  },
+  {
+    "id": 11,
+    "nombre": "Arquitectura en la Nube",
+    "areas": ["Infraestructura", "Tecnología", "DevOps"],
+    "descripcion": "Diseño, despliegue y mantenimiento de infraestructuras escalables en plataformas cloud.",
+    "imagen": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRYMCAh0Xq2xws4pWAHXmECbARhs31KZDjOFgleoCRcQhwzthNP9bGvS5z_NtNnZ5_oPyaR9v-r5s7NdT4",
+    "imagenAlt": "Servidores de centro de datos iluminados conectados en red cloud"
+  },
+  {
+    "id": 12,
+    "nombre": "Finanzas Corporativas",
+    "areas": ["Economía", "Contabilidad", "Negocios"],
+    "descripcion": "Planificación financiera, gestión de inversiones, control de riesgos y optimización de capital empresarial.",
+    "imagen": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTXQwcg9xQ74EMjXAKyDMdfddMNDzciRIImOyz_XCglult0IOdjaV2IB792_OA-AkBNVCB54Nmwut7VM6A",
+    "imagenAlt": "Calculadora financiera sobre documentos con gráficos y métricas empresariales"
+  },
+  {
+    "id": 13,
+    "nombre": "Producción Audiovisual",
+    "areas": ["Arte", "Comunicación", "Multimedia"],
+    "descripcion": "Creación, grabación y postproducción de contenido en vídeo y sonido para cine, televisión o plataformas digitales.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcSa8MHJPyCVhiAnSQ4ietgHcktFriuzB5Tnn_dDaUjxMyi-ecGZiuzxwszSiNrPKpd4U_xduRSDOrBMPlw",
+    "imagenAlt": "Cámara de cine profesional montada en un estudio durante una grabación"
+  },
+  {
+    "id": 14,
+    "nombre": "Robótica Industrial",
+    "areas": ["Ingeniería", "Automatización", "Manufactura"],
+    "descripcion": "Diseño y programación de sistemas robóticos para automatizar líneas de ensamblaje y procesos industriales.",
+    "imagen": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQntYwO_ynH9kXdZVy2-4F1UQFqEJSxcYZjoDCD6O8Mx2L8UDAeIdXUg2v143wglei5QteyTQt9djYHJJM",
+    "imagenAlt": "Brazos robóticos articulados trabajando en una línea de ensamblaje industrial"
+  },
+  {
+    "id": 15,
+    "nombre": "Desarrollo de Videojuegos",
+    "areas": ["Programación", "Arte Digital", "Entretenimiento"],
+    "descripcion": "Creación de mecánicas de juego, modelado 3D, narrativa interactiva y programación de motores gráficos.",
+    "imagen": "https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcQX-cXg7ru1DreygrNboXxyTut7wsgd4bY2wUspezQ4r2yxKVGNA-XrH_BSlQqTrVdgvkinnZiVpHnwddM",
+    "imagenAlt": "Desarrollador trabajando en el diseño de niveles en 3D para un videojuego"
+  },
+  {
+    "id": 16,
+    "nombre": "Recursos Humanos y Talento",
+    "areas": ["Gestión de Personas", "Psicología", "Administración"],
+    "descripcion": "Reclutamiento, formación, desarrollo profesional y fomento de la cultura organizacional.",
+    "imagen": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTPBSR4Oi5HLrKkgJCX7-K12jLVrRhIf0BWtK0OzMWvQscrDx8PDHTWYlSDuo4hTV1z1KkgsTJKMtiSyjs",
+    "imagenAlt": "Equipo de trabajo colaborando en una reunión de recursos humanos"
+  },
+  {
+    "id": 17,
+    "nombre": "Logística y Cadena de Suministro",
+    "areas": ["Operaciones", "Transporte", "Negocios"],
+    "descripcion": "Coordinación del almacenamiento, inventario y distribución eficiente de mercancías a nivel global.",
+    "imagen": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcTTmrr4RD0tmqcBFDAQKTf-Qxkwhe7bGIwwkGNdzjDI6bPcBefHz3qeWKsqru2ZSAlA_alw8iGYNaucuJY",
+    "imagenAlt": "Almacén logístico con estanterías y cajas preparadas para distribución"
+  },
+  {
+    "id": 18,
+    "nombre": "Nutrición y Dietética",
+    "areas": ["Salud", "Bienestar", "Ciencia"],
+    "descripcion": "Estudio de la alimentación humana y elaboración de planes nutricionales adaptados a cada individuo.",
+    "imagen": "https://encrypted-tbn1.gstatic.com/licensed-image?q=tbn:ANd9GcQLHKqacSxxeOZ1qh5itdRqr7NWZUkJ9MXFv91u3icz-7kF5zoDjXllfgsbza0mmYBXis8MgI8ZIGcaJWs",
+    "imagenAlt": "Variedad de frutas y verduras frescas dispuestas sobre una superficie"
+  },
+  {
+    "id": 19,
+    "nombre": "Arquitectura Sostenible",
+    "areas": ["Arquitectura", "Diseño", "Medio Ambiente"],
+    "descripcion": "Diseño de edificaciones que optimizan los recursos naturales y minimizan el impacto ambiental.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcTiiIz12b5FO7hmaV07Jl7PTm6Uw-fAYEO3_wJQQqtezbhPbVQ2WIEHfUo1ASErzptc7oYBza09We9VoN8",
+    "imagenAlt": "Ilustración isométrica de edificios ecológicos con techos verdes y energía solar"
+  },
+  {
+    "id": 20,
+    "nombre": "Traducción e Interpretación",
+    "areas": ["Idiomas", "Comunicación", "Cultura"],
+    "descripcion": "Mediación lingüística y cultural mediante la traducción de textos y la interpretación oral en tiempo real.",
+    "imagen": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcTQkF8l_R29YCEKTG7ErKmaUZ55J2v5ZhpMY6DGq0PBkD9UcNRQN6PobvXyECTvWXZsCO09w3LXWIpbf7k",
+    "imagenAlt": "Micrófono y consola de audio dentro de una cabina de interpretación simultánea"
+  }
+]

@@ -1,0 +1,77 @@
+body {
+    background-color: white;
+}
+
+header nav#cabeza {
+    background-color: white;
+    flex-basis: 100%;
+    display: flex !important; 
+}
+
+header nav#cabeza a {
+    color: black;
+}
+
+header nav#seccion span {
+    border: 0px solid white;
+    padding: 5px;
+}
+
+header nav#dibujo {
+    display: flex !important;
+    font-size: 40px;
+    flex-direction: row;    
+    justify-content: center; 
+    align-items: center;   
+    flex-basis: 100%;
+    gap: 85px;
+}
+
+header nav#titulo {
+    justify-content: center; 
+    align-items: center;
+}
+
+header nav#titulo i {
+    display: none !important;
+}
+
+header nav#seccion {
+    display: flex;
+    flex-direction: row;
+    flex-basis: 100%;
+    justify-content: center; 
+    align-items: center;
+    gap: 10px;
+}
+
+main nav#pie {
+    background-color: orange;
+    display: flex !important;
+    flex-direction: row;
+}
+
+main nav#pie h2 {
+    color: white;
+}
+
+main nav#pie2 {
+    margin-left: auto !important;
+    flex-basis: 30%;
+}
+
+main nav#texto article {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+main nav#texto article nav {
+    flex-basis: 45%;
+    flex-direction: column;
+}
+
+main nav#texto article nav img {
+    width: 35%;
+}

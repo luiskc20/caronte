@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    color: white;
+    background-color: black;
+}
+
+body {
+    background-color: white;
+}
+
+header nav#cabeza {
+   display: flex;
+    flex-basis: 100%;
+    display: none !important; 
+}
+
+header nav#logo {
+   display: flex;
+    flex-basis: 100%; 
+    flex-direction: row-reverse;
+    font-weight: 100;
+    background-color: white;
+    padding: 10px;
+    color: black;
+    font-size: 40px;
+}
+
+header nav#logo i {
+    color: black;
+}
+
+header nav#dibujo {
+    display: none !important;
+    padding: 10px;
+}
+
+header nav#dibujo i {
+    color: green;
+}
+
+header nav#titulo {
+    display: flex;
+    flex-basis: 100%;
+    position: center;
+}
+
+header nav#titulo i {
+    padding: 10px;
+    margin-left: 150px;
+    justify-content: center;
+}
+
+header nav#titulo img {
+    width: 15%;
+}
+
+header nav#seccion {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 10px auto;
+}
+
+header nav#seccion span {
+    border: 1px solid white;
+    padding: 10px;
+}
+
+main nav#pie {
+    background-color: orange;
+    display: block;
+    height: 80px;
+    justify-content: center; 
+    align-items: center;
+}
+
+main nav#pie h2 {
+    color: white;
+}
+main nav#pie2 {
+    flex-basis: 100%;
+}
+
+main nav#texto article {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px 15px;
+}
+
+main nav#texto article nav {
+    border: 1px solid black;
+    border-radius: 3px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 8px;
+    gap: 10px;
+}
+
+main nav#texto article nav img {
+    width: 18%;
+}
+
+main nav#texto article nav nav#bloq {
+    border: 0px solid black;
+    display: flex;
+    flex-direction: column;
+    border: none;
+    padding: 0;
+    align-items: flex-start;
+}
+
+main nav#bloq h1 {
+    color: blue;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+main nav#bloq span {
+    text-indent: 20px;
+    font-size: 14px;
+}

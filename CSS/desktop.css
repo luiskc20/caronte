@@ -1,0 +1,55 @@
+body {
+    background-color: white;
+}
+
+header nav#titulo {
+    display: block;
+    flex-basis: 40%;
+    justify-content: center; 
+    text-align: center;
+}
+
+header nav#dibujo {
+    display: flex !important;
+    font-size: 40px;
+    flex-direction: row;    
+    justify-content: flex-end; 
+    align-items: flex-end;   
+    flex-basis: 45%;
+    gap: 70px;
+    height: 100px;
+    margin-left: auto;
+}
+
+header nav#seccion {
+    display: flex;
+    flex-direction: row;
+    flex-basis: 50%;
+    width: auto;
+    justify-content: right; 
+    align-items: center;
+    margin: 0 0 0 auto;
+    gap: 10px;
+    margin-left: auto;
+    font-size: 13px;
+    gap: 32px;
+}
+
+
+nav#pie2 {
+    margin-left: auto;
+    flex-basis: 20%;
+}
+
+main nav#texto article {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+main nav#texto article nav {
+    flex-direction: column;
+    flex-basis: 30%;
+}
+
